@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.actian.datacloud.pipeline</groupId>
+        <artifactId>datacloud-simple-pipeline</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+    <artifactId>pipeline-components</artifactId>
+    <packaging>pom</packaging>
+    <modules>
+        <module>aggregator-flat-file</module>
+        <module>aggregator-json</module>
+        <module>aggregator-xml</module>
+        <module>dataconnect-realtime</module>
+        <module>job-executor</module>
+        <module>job-monitor</module>
+        <module>listener-aws-s3</module>
+        <module>listener-azure-storage</module>
+        <module>listener-file-folder</module>
+        <module>listener-google-storage</module>
+        <module>splitter-flat-file</module>
+        <module>splitter-json</module>
+        <module>splitter-xml</module>
+        <module>writer-file-folder</module>
+        <module>writer-secure-ftp</module>
+    </modules>
+</project>
